@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="WeatherPro: Accurate and real-time weather forecasts, interactive maps, and global weather insights.">
+    <title>WeatherPro - Accurate Weather Forecasts, Anytime</title>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <ion-icon name="partly-sunny-outline"></ion-icon>
+                WeatherPro
+            </a>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#forecast">Forecast</a>
+                <a href="#features">Features</a>
+                <a href="#faq">FAQ</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <a href="#forecast" class="btn btn-primary">Check Weather</a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1>Accurate Weather <br>Forecasts, Anytime</h1>
+                <p>Stay ahead of the weather with real-time updates, interactive maps, and highly accurate global predictions.</p>
+                <div class="hero-buttons">
+                    <a href="#forecast" class="btn btn-primary">Check Now</a>
+                    <a href="#forecast" class="btn btn-secondary">View Weekly Forecast</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1592210454359-9043f067919b?q=80&w=2070&auto=format&fit=crop" alt="Beautiful Sky and Clouds" class="hero-image">
+                
+                <!-- CURRENT WEATHER (Floating Glass Card) -->
+                <div class="current-weather-card glass">
+                    <div class="cw-header">
+                        <div>
+                            <h3 class="city">New York, USA</h3>
+                            <p class="condition">Partly Cloudy</p>
+                        </div>
+                        <ion-icon name="partly-sunny"></ion-icon>
+                    </div>
+                    <div class="cw-temp">72°<span>F</span></div>
+                    <div class="cw-details">
+                        <span><ion-icon name="water-outline"></ion-icon> Humidity: 45%</span>
+                        <span><ion-icon name="leaf-outline"></ion-icon> Wind: 8 mph</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS SECTION -->
+    <section class="stats">
+        <div class="container stats-container glass">
+            <div class="stat-item">
+                <ion-icon name="people-outline"></ion-icon>
+                <h3>1M+</h3>
+                <p>Active Users</p>
+            </div>
+            <div class="stat-item">
+                <ion-icon name="analytics-outline"></ion-icon>
+                <h3>99.9%</h3>
+                <p>Prediction Accuracy</p>
+            </div>
+            <div class="stat-item">
+                <ion-icon name="earth-outline"></ion-icon>
+                <h3>200+</h3>
+                <p>Countries Covered</p>
+            </div>
+            <div class="stat-item">
+                <ion-icon name="flash-outline"></ion-icon>
+                <h3>Real-time</h3>
+                <p>Live Data Updates</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FORECAST SECTION -->
+    <section id="forecast" class="forecast">
+        <div class="container">
+            <div class="section-title">
+                <h2>7-Day Outlook</h2>
+                <p>Prepare for the week ahead with our precision forecasting.</p>
+            </div>
+            <div class="forecast-grid">
+                <div class="forecast-card glass">
+                    <h4>Today</h4>
+                    <ion-icon class="weather-icon sunny" name="sunny"></ion-icon>
+                    <p class="temp-range">74° / <strong>62°</strong></p>
+                    <p class="desc">Sunny</p>
+                </div>
+                <div class="forecast-card glass">
+                    <h4>Tomorrow</h4>
+                    <ion-icon class="weather-icon partly-sunny" name="partly-sunny"></ion-icon>
+                    <p class="temp-range">71° / <strong>59°</strong></p>
+                    <p class="desc">Partly Cloudy</p>
+                </div>
+                <div class="forecast-card glass">
+                    <h4>Wednesday</h4>
+                    <ion-icon class="weather-icon rainy" name="rainy"></ion-icon>
+                    <p class="temp-range">65° / <strong>55°</strong></p>
+                    <p class="desc">Showers</p>
+                </div>
+                <div class="forecast-card glass">
+                    <h4>Thursday</h4>
+                    <ion-icon class="weather-icon cloud" name="cloud"></ion-icon>
+                    <p class="temp-range">68° / <strong>57°</strong></p>
+                    <p class="desc">Cloudy</p>
+                </div>
+                <div class="forecast-card glass">
+                    <h4>Friday</h4>
+                    <ion-icon class="weather-icon sunny" name="sunny"></ion-icon>
+                    <p class="temp-range">75° / <strong>60°</strong></p>
+                    <p class="desc">Clear</p>
+                </div>
+                <div class="forecast-card glass">
+                    <h4>Saturday</h4>
+                    <ion-icon class="weather-icon thunderstorm" name="thunderstorm"></ion-icon>
+                    <p class="temp-range">64° / <strong>52°</strong></p>
+                    <p class="desc">Storms</p>
+                </div>
+                <div class="forecast-card glass">
+                    <h4>Sunday</h4>
+                    <ion-icon class="weather-icon partly-sunny" name="partly-sunny"></ion-icon>
+                    <p class="temp-range">69° / <strong>56°</strong></p>
+                    <p class="desc">Mostly Clear</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section id="features" class="features bg-light">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Choose WeatherPro?</h2>
+                <p>Enterprise-grade weather intelligence tailored for the everyday user.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="icon-wrap">
+                        <ion-icon name="timer-outline"></ion-icon>
+                    </div>
+                    <h3>Real-Time Updates</h3>
+                    <p>Live satellite data ensures you get the most immediate weather alerts and conditions minute-by-minute.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-wrap">
+                        <ion-icon name="map-outline"></ion-icon>
+                    </div>
+                    <h3>Interactive Maps</h3>
+                    <p>Explore temperature gradients, precipitation radar, and storm tracking on our rich global maps.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-wrap">
+                        <ion-icon name="checkmark-done-circle-outline"></ion-icon>
+                    </div>
+                    <h3>Targeted Accuracy</h3>
+                    <p>Our proprietary algorithms aggregate dozens of models to deliver 99.9% prediction accuracy worldwide.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-wrap">
+                        <ion-icon name="globe-outline"></ion-icon>
+                    </div>
+                    <h3>Global Coverage</h3>
+                    <p>Whether you're in New York or Tokyo, get hyper-local forecasts anywhere across all continents.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>Trusted by Millions</h2>
+                <p>See what our users are saying about our exceptional accuracy.</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card glass">
+                    <div class="rating">
+                        <ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon>
+                    </div>
+                    <p class="feedback">"WeatherPro's exact minute-by-minute rain predictions have saved my daily commute countless times. Highly recommended!"</p>
+                    <div class="user-info">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80" alt="Sarah J." class="user-img">
+                        <div>
+                            <h4>Sarah Jenkins</h4>
+                            <span>Daily Commuter</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card glass">
+                    <div class="rating">
+                        <ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon>
+                    </div>
+                    <p class="feedback">"As a pilot, I need reliable data across different altitudes and regions. WeatherPro provides the depth of insight I require."</p>
+                    <div class="user-info">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80" alt="David M." class="user-img">
+                        <div>
+                            <h4>David Martinez</h4>
+                            <span>Commercial Pilot</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card glass">
+                    <div class="rating">
+                        <ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon><ion-icon name="star-half"></ion-icon>
+                    </div>
+                    <p class="feedback">"The interactive map UI is gorgeous. Being able to track storm fronts effortlessly makes this the best weather app I've used."</p>
+                    <div class="user-info">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=150&q=80" alt="Elena P." class="user-img">
+                        <div>
+                            <h4>Elena Parker</h4>
+                            <span>Outdoors Enthusiast</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section id="faq" class="faq bg-light">
+        <div class="container">
+            <div class="section-title">
+                <h2>Frequently Asked Questions</h2>
+                <p>Everything you need to know about our data and platform.</p>
+            </div>
+            <div class="accordion">
+                <div class="accordion-item">
+                    <input type="checkbox" id="faq1">
+                    <label for="faq1" class="accordion-header">
+                        Where does WeatherPro get its data?
+                        <ion-icon name="chevron-down-outline" class="icon"></ion-icon>
+                    </label>
+                    <div class="accordion-content">
+                        <p>We source our primary data from NOAA, the European Centre for Medium-Range Weather Forecasts (ECMWF), and augment it with thousands of private sensor networks globally.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <input type="checkbox" id="faq2">
+                    <label for="faq2" class="accordion-header">
+                        How accurate are the 7-day forecasts?
+                        <ion-icon name="chevron-down-outline" class="icon"></ion-icon>
+                    </label>
+                    <div class="accordion-content">
+                        <p>Our short-term models (within 72 hours) boast a 99% accuracy rate. Forecasts extending out to 7 days maintain over 85% accuracy depending on regional atmospheric volatility.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <input type="checkbox" id="faq3">
+                    <label for="faq3" class="accordion-header">
+                        Is WeatherPro free to use?
+                        <ion-icon name="chevron-down-outline" class="icon"></ion-icon>
+                    </label>
+                    <div class="accordion-content">
+                        <p>Our core forecasting features are 100% free. We also offer a premium tier for professional users requiring API access, historical data, and deep atmospheric modeling without ads.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <input type="checkbox" id="faq4">
+                    <label for="faq4" class="accordion-header">
+                        Does it work on mobile devices?
+                        <ion-icon name="chevron-down-outline" class="icon"></ion-icon>
+                    </label>
+                    <div class="accordion-content">
+                        <p>Yes, absolutely. Our responsive platform and dedicated iOS/Android applications guarantee a seamless, native-like experience across all devices.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact">
+        <div class="container contact-container">
+            <div class="contact-info">
+                <h2>Get in Touch</h2>
+                <p>Have questions about enterprise data integration or spotted an issue? Reach out to our team.</p>
+                <div class="info-blocks">
+                    <div class="info-item">
+                        <ion-icon name="mail-outline"></ion-icon>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p>support@weatherpro.test</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <ion-icon name="call-outline"></ion-icon>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>+1 (800) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <ion-icon name="location-outline"></ion-icon>
+                        <div>
+                            <h4>Office</h4>
+                            <p>100 Cloud Ave, SF, CA</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form glass">
+                <form action="#" method="POST" onsubmit="event.preventDefault();">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" placeholder="eg. John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="eg. john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="5" placeholder="How can we help you?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <ion-icon name="partly-sunny-outline"></ion-icon>
+                    WeatherPro
+                </a>
+                <p>Delivering precision meteorology and beautiful insights to the world.</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-group">
+                    <h4>Company</h4>
+                    <a href="#">About Us</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Press</a>
+                </div>
+                <div class="link-group">
+                    <h4>Resources</h4>
+                    <a href="#">API Documentation</a>
+                    <a href="#">Blog</a>
+                    <a href="#">Data Models</a>
+                </div>
+                <div class="link-group">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 WeatherPro. All rights reserved.</p>
+            <div class="socials">
+                <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+                <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+                <a href="#"><ion-icon name="logo-linkedin"></ion-icon></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Ionicons Script -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>
